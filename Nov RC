@@ -1,0 +1,48 @@
+For Currys, we've made some further progress with the PRAISE rules since the last Risk Committee meeting
+
+
+Following the approval we received at the September Risk Committee meeting, we implemented the PRAISE rules for Currys no-basket customers.
+
+Using the updated data, we first reviewed the performance of these rules. As shown in the second to last row of Figure 1, after applying the new PRAISE rules on no basket customers, the segment bad rate reduces significantly from 7.30% to 4.79%, which represents a relative reduction of around 34%.
+
+This also brings the overall blended bad rate down from 3.73% to 3.18%, slightly below our previous Equifax benchmark of 3.27%. So this demonstrates the effectiveness of the PRAISE rules in targeting high-risk customers within this segment.
+
+Moving on to the remaining channels, for in-store customers, we’ve decided to maintain the existing strategy for now, allowing more time for the performance data to mature.
+
+For e-commerce customers, however, we can see a relatively higher bad rate. So this month, we’ve shifted our focus to this segment, with the aim of developing more targeted PRAISE rules to further reduce early delinquency while minimising the impact on production.
+
+Before going into the details of the proposed rules, I’d like to briefly highlight their overall impact. As shown in the last row of Figure 1, applying the newly proposed e-commerce rules on top of the existing no-basket rules would further reduce the blended bad rate from 3.18% to 3.02%. So we’re able to achieve an additional improvement in portfolio risk performance by targeting the e-commerce segment.
+
+For this analysis, we’ve used August and September 2026 data, focusing on the 1@1 bad definition due to the limited availability of mature performance data.
+
+In total, we have around 1,900 features across Infinian and TransUnion. Through this exercise, PRAISE systematically generated and evaluated approximately 50,000 candidate rules.
+
+
+
+Moving on to the new rule development, after evaluating the candidate rules, we’ve identified an optimised strategy for e-commerce customers.
+
+The proposed strategy is to decline customers who have either more than seven Infinian applications in the last 30 days, or more than 19 applications in the last 90 days.
+
+As shown in Figure 2, we can see the bad rate distribution across different Infinian application velocity bands. The three bars on the left represent the last 30 days, while the four bars on the right represent the last 90 days.
+
+The highlighted bars represent the customer segments captured by our proposed rules. As we can see, these segments have significantly higher bad rates compared with the lower-velocity groups, suggesting that the rules are effective at identifying customers with elevated credit risk.
+
+Figure 3 shows the overlap between the two rules. Although both rules focus on recent application activity, they capture different time periods. There is some overlap, but each rule also identifies customers that the other does not.
+
+So, by combining these two rules, we’re able to capture different patterns of recent credit-seeking behaviour, rather than relying on a single time window.
+
+Moving on to Figure 4, this summarises the portfolio-level impact of the proposed strategy, based on the 1@1 bad definition.
+
+As we can see, the PRAISE Infinian rules would decline only 77 customers, but 16 of these are bad customers. This gives us a marginal bad balance rate of 18.8%, which is around six times higher than the baseline of 3.03%, with a good-to-bad ratio of 8.94.
+
+This demonstrates that the proposed rules are highly effective at targeting high-risk customers while limiting the impact on the wider portfolio.
+
+In terms of commercial impact, implementing these rules would reduce annualised production by approximately £410,000. The overall acceptance rate would decrease slightly from 27.74% to 27.58%, a reduction of just 0.16 percentage points, or around 0.57% in relative terms.
+
+More importantly, if we compare this with simply tightening the ML score cut-off to 359, which gives us the closest bad rate to our proposed PRAISE strategy, we can see that the PRAISE rules would preserve approximately £2.1 million more production annually, while still achieving a slightly lower bad rate of 2.88%, compared with 2.91% under the score cut-off.
+
+So, we’re able to achieve better risk performance while retaining substantially more business volume.
+
+Based on these results, we’re seeking approval to implement the proposed Infinian PRAISE rules for the Currys e-commerce channel.
+
+We will then review their performance in January 2027 and assess whether there are further opportunities for policy optimisation.
